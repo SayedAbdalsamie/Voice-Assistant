@@ -1,0 +1,7 @@
+# AI Voice Assistant - Python dependencies
+# Install: pip install -r requirements.txt
+
+SpeechRecognition>=3.14.0
+gTTS>=2.5.0
+playsound>=1.2.2
+ollama>=0.6.0
